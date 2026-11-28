@@ -1,5 +1,7 @@
 ## s5lachlan
-I'm a beginner webmaster and server hoster. I like to draw, I don't use Discord, I am a fan of decentralization, FOSS and online forums instead of large social media websites. I oppose large social movements and communities and support small tightly knit communities. I have a sense of humour and I'm not too fond of politics. I'm not too happy about open source software being ratchet about "fascism" and people projecting their identities into their code, code which is just instructions for a computer that doesn't care about you at all. I see Git not as a community but as a means to an end. I will try to make my repositories as straight forward as possible, no silly business. 
+I'm a beginner webmaster and server hoster. I like to draw, I don't use Discord, I am a fan of decentralization, FOSS and online forums instead of large social media websites. I oppose large social movements and communities and support small tightly knit communities. I have a sense of humour and I am a very honest, direct and straight forward person. 
+
+I'm not too happy about open source software being ratchet about "fascism" and people projecting their identities into their code, code which is just instructions for a computer that doesn't care about you at all. I see Git not as a community but as a means to an end. I will try to make my repositories as straight forward as possible, no silly business. 
 
 I currently maintain the following projects
 #### averi.foo ![(Github)](https://github.com/averi-foo/averi-foo) ![(Website)](https://averi.foo)
