@@ -8,6 +8,8 @@ I currently maintain the following projects
 - A custom fork of JSChan, **SFW only** discussion and artist imageboard for anthropomorphic animals.
 - Opened on March 2025. Average userbase ~40 people as of 28/11/26. 315K Posts.
 - Thriving community of artists and memers.
+#### Minicraft: Winter Edition ![(Github)](https://github.com/s5lachlan/minicraft-winter-edition) 
+- A fork/mod of Minicraft Plus with a focus on surviving the cold harsh winter.
 
 I have tons of canceled artistic/game projects but hope that someday I can finish one of them. 
 
